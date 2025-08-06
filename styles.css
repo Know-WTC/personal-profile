@@ -1,0 +1,249 @@
+body {
+  margin: 0;
+  font-family: "Sarabun", sans-serif;
+  background-color: #f8f9fa;
+  color: #343a40;
+}
+
+/* Hero & Nav Section                */
+.hero-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 50px 20px;
+  background-color: #ffffff;
+}
+
+.profile-picture {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 5px solid #ffffff;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.profile-name {
+  margin-top: 20px;
+  margin-bottom: 5px;
+  font-size: 2.5rem;
+  font-weight: 700;
+}
+
+.profile-tagline {
+  margin-top: 0;
+  font-size: 1.2rem;
+  color: #6c757d;
+}
+
+.main-nav {
+  background-color: #ffffff;
+  border-bottom: 1px solid #e9ecef;
+  padding: 15px 0;
+  display: flex;
+  justify-content: center;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.main-nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  gap: 30px;
+}
+
+.main-nav a {
+  text-decoration: none;
+  color: #343a40;
+  font-size: 1rem;
+  font-weight: 700;
+  padding: 5px 10px;
+  transition: color 0.3s ease;
+}
+
+.main-nav a:hover {
+  color: #007bff;
+}
+
+/* Main Content Area (Two-Column)    */
+main {
+  display: block;
+}
+
+.two-column-container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 60px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 80px 20px;
+}
+
+.column {
+  flex: 1;
+}
+
+.section-title {
+  font-size: 2rem;
+  margin-top: 0;
+  margin-bottom: 25px;
+  font-weight: 700;
+  text-align: left;
+}
+
+/* --- คอลัมน์ซ้าย (About Me) --- */
+.about-text {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: #495057;
+  text-align: left;
+}
+
+/* --- (Projects & Skills) --- */
+.project-card {
+  background-color: #ffffff;
+  border-radius: 8px;
+  padding: 30px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+  text-align: left;
+  border: 1px solid #e9ecef;
+  margin-bottom: 25px;
+  max-width: 300px;
+}
+
+.project-card h3 {
+  margin-top: 0;
+  font-size: 1.5rem;
+}
+
+.project-link {
+  display: inline-block;
+  margin-top: 15px;
+  font-weight: 700;
+  color: #007bff;
+  text-decoration: none;
+  transition: transform 0.2s ease;
+}
+
+.project-link:hover {
+  text-decoration: underline;
+  transform: translateX(3px);
+}
+
+/* --- Skills --- */
+.skills-section {
+  margin-top: 60px; /* ระยะห่างจากส่วน Projects */
+}
+
+.skills-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  justify-content: flex-start;
+}
+
+.skills-list li {
+  background-color: #e7f3ff;
+  color: #0056b3;
+  padding: 10px 18px;
+  border-radius: 50px;
+  font-size: 0.95rem;
+  font-weight: 700;
+  border: 1px solid #b3d7ff;
+}
+
+/* Contact Section */
+.contact-section {
+  margin-top: 60px; /* ระยะห่างจาก About Me */
+  text-align: left;
+}
+
+.contact-section p {
+  font-size: 1rem;
+  color: #495057;
+  margin-bottom: 20px;
+}
+
+.contact-links {
+  display: flex;
+  align-items: flex-start; /* จัดให้ชิดซ้าย */
+  gap: 20px; /* ระยะห่างระหว่างลิงก์ */
+}
+
+.contact-links a {
+  color: #007bff;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+
+.contact-links a:hover {
+  text-decoration: underline;
+}
+
+.contact-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.contact-box img {
+  width: 50px;
+  height: auto;
+}
+
+/* Footer Section */
+.site-footer {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.copyright {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #6c757d; /* สีเทาอ่อน */
+}
+
+/* Responsive for Mobile */
+@media (max-width: 820px) {
+  .two-column-container {
+    flex-direction: column;
+    padding-top: 40px;
+    gap: 0;
+  }
+
+  .column-right {
+    margin-top: 60px;
+  }
+
+  .section-title,
+  .about-text {
+    text-align: center;
+  }
+
+  .skills-list {
+    justify-content: center;
+  }
+
+  .contact-section {
+    text-align: center;
+  }
+
+  .contact-links {
+    justify-content: center;
+  }
+
+  .project-card {
+    text-align: center;
+    margin: 0 auto;
+  }
+}
